@@ -17,17 +17,18 @@
     "github-action",
     "github-bot",
     "github-automation"
-
   ],
   "main": "lib/index.js",
   "scripts": {
-    "build": "tsc",
-    "start": "bun run probot run ./lib/index.js",
+    "build": "node init && tsc",
+    "start": "node init && bun run probot run ./lib/index.js",
     "test": "vitest",
     "poststart": "bun start"
   },
   "dependencies": {
-    "@google/generative-ai": "^0.21.0",
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "probot": "^13.4.1"
   },
   "devDependencies": {
