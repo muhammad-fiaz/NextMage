@@ -20,7 +20,9 @@
 </a>
 </div>
 
-
+> [!WARNING]
+> **Deprecated & Discontinued:** **NextMage** is no longer maintained or actively developed. Its automated repository management features (issues, pull requests, labels, and discussion workflows) have been largely superseded by **GitHub Copilot** and native GitHub automation tools. This repository is kept for reference and archival purposes only.
+> 
 Next Mage: Your all-in-one GitHub bot for label, issue, pull request, and discussion management. Streamline your repository maintenance with ease.
 
 ## Setup
